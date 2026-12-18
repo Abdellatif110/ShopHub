@@ -2630,3 +2630,11 @@ footer a{color:#e2e8f0!important}
 ::selection{background:var(--brand);color:#fff}
 @media(max-width:768px){h1{font-size:2.1rem!important}section{padding-left:1rem!important;padding-right:1rem!important}button,.btn{min-height:44px}.product-card,.card{border-radius:16px!important}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.navbar,header,nav{background:rgba(15,23,42,.96)!important;color:#fff!important}
+.navbar a,header a,nav a,.navbar span,header span{color:#fff!important;opacity:1!important}
+.hero h1,.hero h2,.hero p,.hero span,.hero a,.hero button,section h1,section p{opacity:1!important}
+.hero{background:linear-gradient(135deg,#312e81,#4f46e5 55%,#06b6d4)!important;color:#fff!important}
+.hero h1,.hero h2{color:#fff!important}
+.hero p{color:#e0e7ff!important}
+body{overflow-x:hidden}
