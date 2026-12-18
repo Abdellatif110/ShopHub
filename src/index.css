@@ -2638,3 +2638,7 @@ footer a{color:#e2e8f0!important}
 .hero h1,.hero h2{color:#fff!important}
 .hero p{color:#e0e7ff!important}
 body{overflow-x:hidden}
+
+.hero-section h1,.hero-section h2,.hero-main-title,.home-container-premium h1{color:#fff!important;opacity:1!important;animation:none!important}
+.hero-section p,.hero-description,.home-container-premium p{color:#e0e7ff!important;opacity:1!important;animation:none!important}
+.hero-section span,.hero-section a,.hero-section button,.hero-badge,.hero-buttons{opacity:1!important;animation:none!important}
